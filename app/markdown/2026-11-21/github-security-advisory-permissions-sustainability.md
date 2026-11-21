@@ -1,7 +1,7 @@
 # GitHub’s new “Security Advisory Permissions” feature is a massive win for OSS security sustainability
 
 This week GitHub released a new feature for GitHub Security Advisories
-called "Security Advisory Permissions". The feature allows configuring
+called "[Security Advisory Permissions](https://github.blog/changelog/2026-11-20-security-advisory-permissions-are-now-generally-available/)". The feature allows configuring
 repository teams and collaborators permissions to allow viewing, editing, and publishing GitHub Security Advisories.
 This feature has huge implications for the sustainability of security
 work for open source projects. Thank you to the folks involved at GitHub for adding this feature
