@@ -8,23 +8,23 @@
     <docs>http://opml.org/spec2.opml</docs>
   </head>
   <body>
-    <outline text="5Calls" type="rss" xmlUrl="5calls@ino.to" htmlUrl="https://www.inoreader.com"/>
-    <outline text="A Life Well Wasted" type="rss" xmlUrl="https://alifewellwasted.com/episodes/episodes.xml" htmlUrl="https://www.alifewellwasted.com"/>
+    <outline text="A Life Well Wasted" type="rss" xmlUrl="http://www.alifewellwasted.com/episodes/episodes.xml" htmlUrl="http://www.alifewellwasted.com"/>
     <outline text="A New Social" type="rss" xmlUrl="https://blog.anew.social/rss" htmlUrl="https://blog.anew.social"/>
     <outline text="Adrian Howard" type="rss" xmlUrl="https://adrianhoward.com/feed.xml" htmlUrl="https://adrianhoward.com"/>
     <outline text="Aeva Black" type="rss" xmlUrl="https://aeva.online/rss.xml" htmlUrl="https://aeva.online"/>
     <outline text="Alex Gaynor" type="rss" xmlUrl="https://alexgaynor.net/feed.xml" htmlUrl="https://alexgaynor.net"/>
     <outline text="Alexander Obenauer" type="rss" xmlUrl="https://alexanderobenauer.com/assets/feed/rss.xml" htmlUrl="https://alexanderobenauer.com"/>
     <outline text="Allison Parrish" type="rss" xmlUrl="https://posts.decontextualize.com/atom.xml" htmlUrl="https://posts.decontextualize.com"/>
+    <outline text="AltStore" type="rss" xmlUrl="https://blog.altstore.io/feed.xml" htmlUrl="https://blog.altstore.io"/>
     <outline text="Analogue" type="rss" xmlUrl="https://www.analogue.co/feed/all" htmlUrl="https://www.analogue.co/feed/all"/>
     <outline text="Andrew Ayer" type="rss" xmlUrl="https://www.agwa.name/blog/feed" htmlUrl="https://www.agwa.name/blog"/>
     <outline text="Andrew Godwin" type="rss" xmlUrl="https://www.aeracode.org/feed/rss2" htmlUrl="https://localhost"/>
     <outline text="Andrew Moses" type="rss" xmlUrl="https://www.amoses.dev/rss.xml" htmlUrl="https://www.amoses.dev"/>
     <outline text="Andrew Nesbitt" type="rss" xmlUrl="https://nesbitt.io/feed.xml" htmlUrl="http://nesbitt.io"/>
-    <outline text="Anil Dash" type="rss" xmlUrl="https://www.anildash.com/feed.xml" htmlUrl="https://anildash.com"/>
+    <outline text="Anil Dash" type="rss" xmlUrl="https://anildash.com/feed.xml" htmlUrl="https://anildash.com"/>
     <outline text="Annie" type="rss" xmlUrl="https://anniemueller.com/posts_feed" htmlUrl="https://anniemueller.com"/>
     <outline text="Antoine Mayerowitz" type="rss" xmlUrl="https://www.mayerowitz.io/feed" htmlUrl="https://www.mayerowitz.io"/>
-    <outline text="Antonio Cuni" type="rss" xmlUrl="http://antocuni.eu/feed_rss_created.xml" htmlUrl="https://antocuni.eu"/>
+    <outline text="Antonio Cuni" type="rss" xmlUrl="https://antocuni.eu/feed_rss_created.xml" htmlUrl="https://antocuni.eu"/>
     <outline text="Applied Social Media Lab" type="rss" xmlUrl="https://asml.cyber.harvard.edu/feed" htmlUrl="https://asml.cyber.harvard.edu"/>
     <outline text="April King" type="rss" xmlUrl="https://grayduck.mn/feeds/all.atom.xml" htmlUrl="https://grayduck.mn"/>
     <outline text="Ariadne Conill" type="rss" xmlUrl="https://ariadne.space/index.xml" htmlUrl="https://ariadne.space"/>
@@ -36,6 +36,7 @@
     <outline text="Barbara Shaurette" type="rss" xmlUrl="https://mechanicalgirl.com/rss" htmlUrl="https://www.mechanicalgirl.com"/>
     <outline text="Bastian Venthur" type="rss" xmlUrl="https://venthur.de/atom.xml" htmlUrl="https://venthur.de"/>
     <outline text="Ben Awad" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC-8QAzbLcRglXeN_MY9blyw" htmlUrl="https://www.youtube.com/channel/UC-8QAzbLcRglXeN_MY9blyw"/>
+    <outline text="Ben Werdmüller" type="rss" xmlUrl="https://werd.io/?_t=rss" htmlUrl="https://werd.io"/>
     <outline text="Benjamin Hollon" type="rss" xmlUrl="https://benjaminhollon.com/musings/feed" htmlUrl="https://benjaminhollon.com/musings"/>
     <outline text="Better Simple" type="rss" xmlUrl="https://www.better-simple.com/atom.xml" htmlUrl="https://www.better-simple.com"/>
     <outline text="Boxy Pixel" type="rss" xmlUrl="boxypixel@ino.to" htmlUrl="https://www.inoreader.com"/>
@@ -53,30 +54,28 @@
     <outline text="Changeset" type="rss" xmlUrl="https://buttondown.email/Changeset/rss" htmlUrl="https://buttondown.email/Changeset"/>
     <outline text="Chris Siebenmann" type="rss" xmlUrl="https://utcc.utoronto.ca/~cks/space/blog/?atom" htmlUrl="https://utcc.utoronto.ca/~cks/space/blog"/>
     <outline text="Christine Lemmer-Webber" type="rss" xmlUrl="https://dustycloud.org/blog/index.xml" htmlUrl="https://dustycloud.org"/>
-    <outline text="Colin Devroe" type="rss" xmlUrl="https://cdevroe.com/feed" htmlUrl="https://cdevroe.com/blog"/>
+    <outline text="Combo feed for Everything Colin" type="rss" xmlUrl="https://cdevroe.com/feed" htmlUrl="https://cdevroe.com/blog"/>
     <outline text="Computer Graphics &amp; Programming with Pekka Väänänen - 30fps.net" type="rss" xmlUrl="https://30fps.net/atom.xml" htmlUrl="https://30fps.net"/>
     <outline text="Core Dispatch" type="rss" xmlUrl="https://coredispatch.xyz/api/feed/rss" htmlUrl="https://coredispatch.xyz/api/feed/rss"/>
     <outline text="Cuyler's blog" type="rss" xmlUrl="https://cuyler36.github.io///feed.xml" htmlUrl="https://cuyler36.github.io"/>
-    <outline text="Cyber Celibate" type="rss" xmlUrl="https://www.cybercelibate.com/feed" htmlUrl="https://www.cybercelibate.com"/>
     <outline text="Dampfkraft" type="rss" xmlUrl="https://www.dampfkraft.com/index.rss" htmlUrl="https://dampfkraft.com"/>
     <outline text="Dan Lew" type="rss" xmlUrl="https://blog.danlew.net/rss" htmlUrl="https://blog.danlew.net"/>
     <outline text="Dan Sinker" type="rss" xmlUrl="https://dansinker.com/feed.xml" htmlUrl="https://dansinker.com"/>
     <outline text="Daniel Appelquist" type="rss" xmlUrl="https://www.torgo.com/blog/feed" htmlUrl="https://www.torgo.com/blog"/>
-    <outline text="Daniel Stenberg" type="rss" xmlUrl="http://daniel.haxx.se/blog/feed" htmlUrl="https://daniel.haxx.se/blog"/>
+    <outline text="Daniel Stenberg" type="rss" xmlUrl="https://daniel.haxx.se/blog/feed" htmlUrl="https://daniel.haxx.se/blog"/>
     <outline text="Darius Kazemi" type="rss" xmlUrl="https://tinysubversions.com/feed.xml" htmlUrl="https://tinysubversions.com"/>
     <outline text="David Jones" type="rss" xmlUrl="webfeed://https%3A%2F%2Fhome.octetfont.com%2Fblog%2F--63516a8a" htmlUrl="https://home.octetfont.com/blog"/>
     <outline text="David Lord" type="rss" xmlUrl="https://davidism.com/feed" htmlUrl="https://davidism.com"/>
+    <outline text="Deciphering Glyph" type="rss" xmlUrl="https://glyph.twistedmatrix.com/feeds/posts/default" htmlUrl="https://glyph.twistedmatrix.com"/>
     <outline text="Deciphering Glyph" type="rss" xmlUrl="https://blog.glyph.im/feeds/all.atom.xml" htmlUrl="https://blog.glyph.im"/>
-    <outline text="Deciphering Glyph" type="rss" xmlUrl="http://glyph.twistedmatrix.com/feeds/posts/default" htmlUrl="https://blog.glyph.im"/>
     <outline text="Dhole Moments" type="rss" xmlUrl="https://soatok.blog/feed" htmlUrl="https://soatok.blog"/>
-    <outline text="Did You Know Gaming?" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCyS4xQE6DK4_p3qXQwJQAyA" htmlUrl="https://www.youtube.com/channel/UCyS4xQE6DK4_p3qXQwJQAyA/videos"/>
+    <outline text="Did You Know Gaming?" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCyS4xQE6DK4_p3qXQwJQAyA" htmlUrl="http://www.youtube.com/user/DYKGaming"/>
     <outline text="Digital Seams" type="rss" xmlUrl="https://digitalseams.com/blog?format=rss" htmlUrl="https://digitalseams.com"/>
     <outline text="Dolphin Emulator" type="rss" xmlUrl="https://dolphin-emu.org/blog/feeds" htmlUrl="https://dolphin-emu.org/blog"/>
     <outline text="Duane O'Brien" type="rss" xmlUrl="https://www.duaneobrien.com/rss" htmlUrl="https://www.duaneobrien.com"/>
     <outline text="Dustin Ingram" type="rss" xmlUrl="https://dustingram.com/atom.xml" htmlUrl="https://dustingram.com"/>
     <outline text="Ecosystems Blog" type="rss" xmlUrl="https://blog.ecosyste.ms/feed.xml" htmlUrl="http://0.0.0.0:5000"/>
     <outline text="Eli Lipsitz" type="rss" xmlUrl="https://eli.lipsitz.net/index.xml" htmlUrl="https://eli.lipsitz.net"/>
-    <outline text="Elliot Crespel" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCefAbzsWZE4uXU-mqQMrr4Q" htmlUrl="https://www.youtube.com/channel/UCefAbzsWZE4uXU-mqQMrr4Q"/>
     <outline text="Emily Gorcenski" type="rss" xmlUrl="https://emilygorcenski.com/tags/indieweb/index.xml" htmlUrl="https://emilygorcenski.com/tags/indieweb"/>
     <outline text="Emma Typing" type="rss" xmlUrl="https://emmatyping.dev/feeds/all.atom.xml" htmlUrl="https://emmatyping.dev"/>
     <outline text="Eric Matthes" type="rss" xmlUrl="https://www.mostlypython.com/rss" htmlUrl="https://www.mostlypython.com"/>
@@ -84,7 +83,7 @@
     <outline text="Erin Kissane" type="rss" xmlUrl="https://erinkissane.com/feed.rss" htmlUrl="https://erinkissane.com"/>
     <outline text="Erlend Sogge Heggen" type="rss" xmlUrl="https://blog.muni.town/rss" htmlUrl="https://blog.muni.town"/>
     <outline text="Ethan Marcotte" type="rss" xmlUrl="https://ethanmarcotte.com/wrote/feed.xml" htmlUrl="https://ethanmarcotte.com"/>
-    <outline text="Evan Hahn" type="rss" xmlUrl="https://evanhahn.com/blog/index.xml" htmlUrl="https://evanhahn.com/blog"/>
+    <outline text="Evan Hahn" type="rss" xmlUrl="https://evanhahn.com/feed.xml" htmlUrl="https://evanhahn.com"/>
     <outline text="FRGMNT Coffee" type="rss" xmlUrl="frgmntcoffee@ino.to" htmlUrl="https://www.inoreader.com"/>
     <outline text="Fabien Sanglard" type="rss" xmlUrl="https://fabiensanglard.net/rss.xml" htmlUrl="https://fabiensanglard.net"/>
     <outline text="Fershad Irani" type="rss" xmlUrl="https://fershad.com/feed-posts.xml" htmlUrl="https://fershad.com"/>
@@ -94,9 +93,9 @@
     <outline text="Foxes in Love" type="rss" xmlUrl="https://foxes-in-love.tumblr.com/rss" htmlUrl="https://foxes-in-love.tumblr.com"/>
     <outline text="Frederik Braun" type="rss" xmlUrl="https://frederikbraun.de/feeds/all.atom.xml" htmlUrl="https://frederikbraun.de"/>
     <outline text="Game Garage" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCohhR4cYWHl4wJdkyelbJHg" htmlUrl="https://www.youtube.com/channel/UCohhR4cYWHl4wJdkyelbJHg"/>
-    <outline text="Garrett Bucks" type="rss" xmlUrl="https://thewhitepages.net/feed" htmlUrl="https://thewhitepages.net"/>
+    <outline text="Garrett Bucks" type="rss" xmlUrl="https://thewhitepages.substack.com/feed" htmlUrl="https://thewhitepages.substack.com"/>
     <outline text="Georgi Ker" type="rss" xmlUrl="https://georgiker.com/blog/index.xml" htmlUrl="https://georgiker.com/blog"/>
-    <outline text="Gered King" type="rss" xmlUrl="http://www.blarg.ca/rss" htmlUrl="https://blarg.ca"/>
+    <outline text="Gered King" type="rss" xmlUrl="http://blarg.ca/rss" htmlUrl="http://blarg.ca"/>
     <outline text="Ghidra Ninja" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC3S8vxwRfqLBdIhgRlDRVzw" htmlUrl="https://www.youtube.com/channel/UC3S8vxwRfqLBdIhgRlDRVzw"/>
     <outline text="Gina Häußge" type="rss" xmlUrl="https://foosel.net/blog/index.xml" htmlUrl="https://foosel.net/blog"/>
     <outline text="Gina Timpani" type="rss" xmlUrl="https://notetoself.studio/index.xml" htmlUrl="https://notetoself.studio"/>
@@ -123,19 +122,22 @@
     <outline text="Infrequently Noted" type="rss" xmlUrl="https://infrequently.org/feed" htmlUrl="https://infrequently.org"/>
     <outline text="Ink &amp; Switch" type="rss" xmlUrl="https://www.inkandswitch.com/index.xml" htmlUrl="https://www.inkandswitch.com"/>
     <outline text="Internet Security Research Group" type="rss" xmlUrl="https://www.abetterinternet.org/index.xml" htmlUrl="https://www.abetterinternet.org"/>
+    <outline text="Into the Aether" type="rss" xmlUrl="https://feeds.transistor.fm/intotheaether" htmlUrl="https://intothecast.online"/>
     <outline text="Iris Meredith" type="rss" xmlUrl="https://deadsimpletech.com/rss" htmlUrl="https://deadsimpletech.com"/>
     <outline text="Isosceles" type="rss" xmlUrl="https://blog.isosceles.com/rss" htmlUrl="https://blog.isosceles.com"/>
     <outline text="Jacob Kaplan-Moss" type="rss" xmlUrl="https://jacobian.org/feed" htmlUrl="http://jacobian.org"/>
-    <outline text="James Bennett" type="rss" xmlUrl="https://www.b-list.org/feeds/entries" htmlUrl="http://www.b-list.org/feeds/entries"/>
+    <outline text="Jaime Rodríguez-Guerra" type="rss" xmlUrl="https://rjai.me/index.xml" htmlUrl="https://rjai.me"/>
+    <outline text="James Bennett" type="rss" xmlUrl="https://www.b-list.org/feeds/entries" htmlUrl="https://www.b-list.org/feeds/entries"/>
     <outline text="James Chambers" type="rss" xmlUrl="https://jamchamb.net/feed.xml" htmlUrl="https://jamchamb.net"/>
     <outline text="Japhy Riddle" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCKeTCCYBg0CFrFHm2nxx_rQ" htmlUrl="https://www.youtube.com/channel/UCKeTCCYBg0CFrFHm2nxx_rQ"/>
     <outline text="Jay Miller" type="rss" xmlUrl="https://kjaymiller.com/blog.rss" htmlUrl="https://example.com"/>
     <outline text="Jeff's Animal Crossing Blog" type="rss" xmlUrl="https://www.jvgs.net/acblog/feed" htmlUrl="https://www.jvgs.net/acblog"/>
+    <outline text="Jess Izen" type="rss" xmlUrl="https://blog.jessizen.com/atom.xml" htmlUrl="https://blog.jessizen.com"/>
     <outline text="JessicaIn3D" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCJIx6QNSYoUNH3GTLxPN3qw" htmlUrl="https://www.youtube.com/channel/UCJIx6QNSYoUNH3GTLxPN3qw"/>
     <outline text="Jim Nielsen" type="rss" xmlUrl="https://blog.jim-nielsen.com/feed.xml" htmlUrl="https://blog.jim-nielsen.com"/>
     <outline text="Joel Spolsky" type="rss" xmlUrl="https://www.joelonsoftware.com/feed" htmlUrl="https://www.joelonsoftware.com"/>
     <outline text="Jonathan Traynor" type="rss" xmlUrl="https://www.jofamo.com/blog?format=rss" htmlUrl="https://www.jofamo.com/blog"/>
-    <outline text="Julia Evans" type="rss" xmlUrl="http://jvns.ca/atom.xml" htmlUrl="http://jvns.ca"/>
+    <outline text="Julia Evans" type="rss" xmlUrl="https://jvns.ca/atom.xml" htmlUrl="https://jvns.ca"/>
     <outline text="Julia Ferraioli" type="rss" xmlUrl="https://www.juliaferraioli.com/index.xml" htmlUrl="https://juliaferraioli.com"/>
     <outline text="Jürgen Geuter" type="rss" xmlUrl="https://tante.cc/category/writing/english/feed" htmlUrl="https://tante.cc"/>
     <outline text="KRAZAM" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCgBVkKoOAr3ajSdFFLp13_A" htmlUrl="https://www.youtube.com/channel/UCgBVkKoOAr3ajSdFFLp13_A"/>
@@ -161,7 +163,7 @@
     <outline text="Mat Duggan" type="rss" xmlUrl="https://matduggan.com/rss" htmlUrl="https://matduggan.com"/>
     <outline text="Matt Greer" type="rss" xmlUrl="https://mattgreer.dev/feed.xml" htmlUrl="https://mattgreer.dev"/>
     <outline text="Matt Greer" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCmyTzNnbK2oh_pV472qipAA" htmlUrl="https://www.youtube.com/channel/UCmyTzNnbK2oh_pV472qipAA"/>
-    <outline text="Matthew Haughey" type="rss" xmlUrl="https://a.wholelottanothing.org/rss" htmlUrl="https://a.wholelottanothing.org"/>
+    <outline text="Matthew Haughey" type="rss" xmlUrl="https://a.wholelottanothing.org/feed" htmlUrl="https://a.wholelottanothing.org"/>
     <outline text="Max Glenister" type="rss" xmlUrl="https://blog.omgmog.net/feed.xml" htmlUrl="https://blog.omgmog.net"/>
     <outline text="Melon" type="rss" xmlUrl="https://thoughts.melonking.net/atom/?section=thoughts" htmlUrl="https://thoughts.melonking.net"/>
     <outline text="Michael Ashworth" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC5bN6XKHDCFt_wYAJmsP_Mg" htmlUrl="http://www.youtube.com/user/DaysAreRare"/>
@@ -187,7 +189,6 @@
     <outline text="Nikita Prokopov" type="rss" xmlUrl="https://tonsky.me/atom.xml" htmlUrl="https://tonsky.me"/>
     <outline text="Nintendo Classics" type="rss" xmlUrl="https://raw.githubusercontent.com/sethmlarson/nintendo-classics/refs/heads/main/nintendo-classics.xml" htmlUrl="https://github.com/sethmlarson/nintendo-classics"/>
     <outline text="Nintendo Collecting" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCkMlE43OUrn7S1HKnk2-HzA" htmlUrl="http://www.youtube.com/user/lithium017"/>
-    <outline text="Non-Zero Sum Games Blog" type="rss" xmlUrl="https://nonzerosum.games/rss.xml" htmlUrl="https://nonzerosum.games"/>
     <outline text="Open Source Security" type="rss" xmlUrl="https://opensourcesecurity.io/feed" htmlUrl="https://opensourcesecurity.io"/>
     <outline text="Own Your Web" type="rss" xmlUrl="https://newsletter.ownyourweb.site/rss.xml" htmlUrl="https://newsletter.ownyourweb.site"/>
     <outline text="Patrick Lauke" type="rss" xmlUrl="https://www.splintered.co.uk/feeds/news.xml" htmlUrl="https://www.splintered.co.uk/news"/>
@@ -202,26 +203,24 @@
     <outline text="Push the Red Button" type="rss" xmlUrl="https://feeds.feedburner.com/PushTheRedButton" htmlUrl="https://moyix.blogspot.com"/>
     <outline text="PyCon US" type="rss" xmlUrl="https://pycon.blogspot.com/feeds/posts/default?alt=rss" htmlUrl="https://pycon.blogspot.com"/>
     <outline text="PyCon US" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCMjMBMGt0WJQLeluw6qNJuA" htmlUrl="https://www.youtube.com/channel/UCMjMBMGt0WJQLeluw6qNJuA"/>
-    <outline text="Python Insider" type="rss" xmlUrl="https://blog.python.org/rss.xml" htmlUrl="https://blog.python.org"/>
+    <outline text="Python Insider" type="rss" xmlUrl="https://blog.python.org/feeds/posts/default" htmlUrl="https://blog.python.org"/>
     <outline text="Python Package Index" type="rss" xmlUrl="https://blog.pypi.org/feed_rss_created.xml" htmlUrl="https://blog.pypi.org"/>
-    <outline text="Python Software Foundation" type="rss" xmlUrl="https://pyfound.blogspot.com/feeds/posts/default" htmlUrl="https://pyfound.blogspot.com"/>
+    <outline text="Python Software Foundation" type="rss" xmlUrl="https://pyfound.blogspot.com/atom.xml" htmlUrl="https://pyfound.blogspot.com"/>
     <outline text="Python⇒Speed" type="rss" xmlUrl="https://pythonspeed.com/atom.xml" htmlUrl="https://pythonspeed.com"/>
-    <outline text="Queer Space Collective" type="rss" xmlUrl="queerspacecollective@ino.to" htmlUrl="https://www.inoreader.com"/>
     <outline text="Quentin Pradet" type="rss" xmlUrl="https://quentin.pradet.me/blog/feeds/all.atom.xml" htmlUrl="https://quentin.pradet.me/blog"/>
-    <outline text="Racket MN" type="rss" xmlUrl="racketmn@ino.to" htmlUrl="https://www.inoreader.com"/>
     <outline text="Raúl Negrón-Otero" type="rss" xmlUrl="https://raulnegron.me/index.xml" htmlUrl="https://raulnegron.me"/>
     <outline text="Read the Tea Leaves" type="rss" xmlUrl="https://nolanlawson.com/feed" htmlUrl="https://nolanlawson.com"/>
     <outline text="RedMonk Tech Events" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCaUtAK8xECTkETCYivJegeQ" htmlUrl="https://www.youtube.com/channel/UCaUtAK8xECTkETCYivJegeQ"/>
     <outline text="Retro Game Mechanics Explained" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCwRqWnW5ZkVaP_lZF7caZ-g" htmlUrl="https://www.youtube.com/feeds"/>
     <outline text="Retro Odyssey" type="rss" xmlUrl="https://gist.githubusercontent.com/sethmlarson/b5e2683ad1a6a9801472173b821f6e85/raw/04318ef9fc803c6ab9da74787e21a539c14ba496/retro-odyssey.xml" htmlUrl="https://gist.githubusercontent.com/sethmlarson/b5e2683ad1a6a9801472173b821f6e85/raw/04318ef9fc803c6ab9da74787e21a539c14ba496/retro-odyssey.xml"/>
-    <outline text="RetroRGB" type="rss" xmlUrl="https://retrorgb.com/feed" htmlUrl="https://retrorgb.com"/>
+    <outline text="RetroRGB" type="rss" xmlUrl="https://www.retrorgb.com/feed" htmlUrl="https://www.retrorgb.com"/>
     <outline text="Riley Testut" type="rss" xmlUrl="https://rileytestut.com/feed.xml" htmlUrl="https://rileytestut.com"/>
     <outline text="Riley Walz" type="rss" xmlUrl="webfeed://https%3A%2F%2Fwalzr.com%2F--064b4a85" htmlUrl="https://walzr.com"/>
     <outline text="Robb Knight" type="rss" xmlUrl="https://rknight.me/subscribe/posts/atom.xml" htmlUrl="https://rknight.me"/>
-    <outline text="Robert Heaton" type="rss" xmlUrl="https://robertheaton.com/feed.xml" htmlUrl="https://robertheaton.com"/>
-    <outline text="Robin Berjon" type="rss" xmlUrl="https://berjon.com/feed.atom" htmlUrl="https://berjon.com"/>
+    <outline text="Robert Heaton" type="rss" xmlUrl="https://robertheaton.com/feed.xml" htmlUrl="http://robertheaton.com"/>
+    <outline text="Robin Berjon" type="rss" xmlUrl="https://berjon.com/feed.atom" htmlUrl="http://berjon.com"/>
     <outline text="Rotating Sandwiches" type="rss" xmlUrl="https://rotatingsandwiches.com/feed" htmlUrl="https://rotatingsandwiches.com"/>
-    <outline text="Russ Cox" type="rss" xmlUrl="http://research.swtch.com/feed.atom" htmlUrl="http://research.swtch.com/feed.atom"/>
+    <outline text="Russ Cox" type="rss" xmlUrl="https://research.swtch.com/feed.atom" htmlUrl="https://research.swtch.com/feed.atom"/>
     <outline text="Ryan Castellucci" type="rss" xmlUrl="https://rya.nc/feeds/all.xml" htmlUrl="https://rya.nc"/>
     <outline text="SLSA" type="rss" xmlUrl="https://slsa.dev/feed.xml" htmlUrl="https://slsa.dev"/>
     <outline text="Saadia Carbis" type="rss" xmlUrl="https://diggingforfire.blog/index.xml" htmlUrl="https://diggingforfire.blog"/>
@@ -241,10 +240,9 @@
     <outline text="Squishy Computer" type="rss" xmlUrl="https://newsletter.squishy.computer/feed" htmlUrl="https://newsletter.squishy.computer"/>
     <outline text="Stargirl Flowers" type="rss" xmlUrl="https://blog.thea.codes/feed.xml" htmlUrl="https://blog.thea.codes"/>
     <outline text="Steph Ango" type="rss" xmlUrl="https://stephango.com/feed.xml" htmlUrl="https://stephango.com"/>
-    <outline text="Stop Skeletons From Fighting" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC5Xeb9-FhZXgvw340n7PsCQ" htmlUrl="https://www.youtube.com/channel/UC5Xeb9-FhZXgvw340n7PsCQ/videos"/>
-    <outline text="Sumana Harihareswara" type="rss" xmlUrl="https://www.harihareswara.net/rss" htmlUrl="https://www.harihareswara.net/rss"/>
+    <outline text="Stop Skeletons From Fighting" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC5Xeb9-FhZXgvw340n7PsCQ" htmlUrl="http://www.youtube.com/user/lophatjello"/>
+    <outline text="Sumana Harihareswara" type="rss" xmlUrl="https://www.harihareswara.net/rss.xml" htmlUrl="https://www.harihareswara.net/ces.shtml"/>
     <outline text="Supper Mario Broth" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCOYp9uozJ-qpqmhZrPmUahw" htmlUrl="https://www.youtube.com/channel/UCOYp9uozJ-qpqmhZrPmUahw"/>
-    <outline text="Sustain" type="rss" xmlUrl="https://feeds.fireside.fm/sustain/rss" htmlUrl="https://podcast.sustainoss.org"/>
     <outline text="System of Levers" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCSH44z64-vxbVY3nXePm6xA" htmlUrl="https://www.youtube.com/channel/UCSH44z64-vxbVY3nXePm6xA"/>
     <outline text="Taylor Dahlin" type="rss" xmlUrl="https://taylordahlin.com/f.atom" htmlUrl="https://taylordahlin.com"/>
     <outline text="Technology Connections" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCy0tKL1T7wFoYcxCe0xjN6Q" htmlUrl="https://www.youtube.com/channel/UCy0tKL1T7wFoYcxCe0xjN6Q"/>
@@ -254,6 +252,7 @@
     <outline text="The HTML Review" type="rss" xmlUrl="https://thehtml.review/rss.xml" htmlUrl="https://thehtml.review"/>
     <outline text="The Perry Bible Fellowship" type="rss" xmlUrl="https://pbfcomics.com/feed" htmlUrl="https://pbfcomics.com"/>
     <outline text="The Pudding" type="rss" xmlUrl="https://pudding.cool/rss.xml" htmlUrl="https://pudding.cool"/>
+    <outline text="The Retro Future" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCefAbzsWZE4uXU-mqQMrr4Q" htmlUrl="https://www.youtube.com/channel/UCefAbzsWZE4uXU-mqQMrr4Q"/>
     <outline text="Thomas Depierre" type="rss" xmlUrl="https://softwaremaxims.com/feed.xml" htmlUrl="https://softwaremaxims.com"/>
     <outline text="Thrilling Tales of Old Video Games" type="rss" xmlUrl="https://www.thrillingtalesofoldvideogames.com/special?format=rss" htmlUrl="https://www.thrillingtalesofoldvideogames.com/special"/>
     <outline text="Time Extension (Nintendo)" type="rss" xmlUrl="https://www.timeextension.com/feeds/latest/tags/nintendo" htmlUrl="https://www.timeextension.com/feeds/latest"/>
@@ -264,13 +263,12 @@
     <outline text="Unplanned Obsolescence" type="rss" xmlUrl="https://unplannedobsolescence.com/atom.xml" htmlUrl="https://unplannedobsolescence.com"/>
     <outline text="Victor Stinner" type="rss" xmlUrl="https://vstinner.github.io/feeds/all.atom.xml" htmlUrl="https://vstinner.github.io"/>
     <outline text="Video Game History Foundation" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCicVsS0zrUPrA3RaOJO5oBg" htmlUrl="https://www.youtube.com/channel/UCicVsS0zrUPrA3RaOJO5oBg"/>
-    <outline text="Vintage Computing and Gaming" type="rss" xmlUrl="https://www.vintagecomputing.com/index.php/feed" htmlUrl="https://www.vintagecomputing.com"/>
+    <outline text="Vintage Computing and Gaming" type="rss" xmlUrl="http://www.vintagecomputing.com/index.php/feed" htmlUrl="http://www.vintagecomputing.com"/>
     <outline text="Vlad-Stefan Harbuz" type="rss" xmlUrl="https://vlad.website/index.xml" htmlUrl="https://vlad.website"/>
     <outline text="WULFF DEN" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCr613nJgA50o8DUUT00qHvw" htmlUrl="http://www.youtube.com/channel/UCr613nJgA50o8DUUT00qHvw"/>
     <outline text="WULFF DEN Podcast" type="rss" xmlUrl="https://anchor.fm/s/3c6f99b0/podcast/rss" htmlUrl="https://anchor.fm"/>
-    <outline text="Waxy" type="rss" xmlUrl="https://waxy.org/feed" htmlUrl="https://waxy.org"/>
-    <outline text="Werd I/O" type="rss" xmlUrl="https://werd.io/rss" htmlUrl="https://werd.io"/>
-    <outline text="William Woodruff" type="rss" xmlUrl="http://blog.yossarian.net/feed.xml" htmlUrl="https://blog.yossarian.net"/>
+    <outline text="Waxy" type="rss" xmlUrl="http://waxy.org/index.xml" htmlUrl="http://waxy.org"/>
+    <outline text="William Woodruff" type="rss" xmlUrl="https://blog.yossarian.net/feed.xml" htmlUrl="https://blog.yossarian.net"/>
     <outline text="Willow Protocol" type="rss" xmlUrl="https://willowprotocol.org/rss_news.xml" htmlUrl="https://willowprotocol.org/more/changes/index.html#news_and_updates"/>
     <outline text="Yakumono" type="rss" xmlUrl="https://luigiblood.neocities.org/feed.blog.xml" htmlUrl="https://luigiblood.neocities.org/blog"/>
     <outline text="Your Cool Uncle Marisa" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCKhw19mznhm4Ar9NcO1vzBw" htmlUrl="https://www.youtube.com/channel/UCKhw19mznhm4Ar9NcO1vzBw"/>
@@ -287,13 +285,14 @@
     <outline text="mGBA" type="rss" xmlUrl="https://mgba.io/feed.xml" htmlUrl="https://mgba.io"/>
     <outline text="marginalia.nu" type="rss" xmlUrl="https://www.marginalia.nu/log/index.xml" htmlUrl="https://www.marginalia.nu/log"/>
     <outline text="nyptu" type="rss" xmlUrl="https://nytpu.com/gemlog/atom.xml" htmlUrl="https://nytpu.com/gemlog/index.gmi"/>
+    <outline text="one more run" type="rss" xmlUrl="https://onemorerun.blog/posts_feed" htmlUrl="https://onemorerun.blog"/>
     <outline text="plasticbag.org by Tom Coates" type="rss" xmlUrl="http://plasticbag.org/feed" htmlUrl="http://plasticbag.org"/>
     <outline text="sometimes.digital - personal website" type="rss" xmlUrl="https://sometimes.digital/feed.xml" htmlUrl="https://sometimes.digital/feed.xml"/>
-    <outline text="suckerpinch" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC3azLjQuz9s5qk76KEXaTvA" htmlUrl="https://www.youtube.com/channel/UC3azLjQuz9s5qk76KEXaTvA/videos"/>
+    <outline text="suckerpinch" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC3azLjQuz9s5qk76KEXaTvA" htmlUrl="http://www.youtube.com/user/suckerpinch"/>
     <outline text="taylor.town" type="rss" xmlUrl="https://taylor.town/feed.xml" htmlUrl="https://taylor.town/feed.xml"/>
     <outline text="there oughta be" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCIWNx4p5mYJfjg986z228Qg" htmlUrl="https://www.youtube.com/channel/UCIWNx4p5mYJfjg986z228Qg"/>
     <outline text="toruzz" type="rss" xmlUrl="https://toruzz.com/blog/rss.xml" htmlUrl="https://toruzz.com/blog"/>
-    <outline text="videogamedunkey" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCsvn_Po0SmunchJYOWpOxMg" htmlUrl="https://www.youtube.com/channel/UCsvn_Po0SmunchJYOWpOxMg/videos"/>
+    <outline text="videogamedunkey" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCsvn_Po0SmunchJYOWpOxMg" htmlUrl="http://www.youtube.com/user/videogamedunkey"/>
     <outline text="visualrambling.space" type="rss" xmlUrl="webfeed://https%3A%2F%2Fvisualrambling.space%2F--5c4e99e5" htmlUrl="https://visualrambling.space"/>
     <outline text="visualrambling.space" type="rss" xmlUrl="https://visualrambling.space/rss.xml" htmlUrl="https://visualrambling.space"/>
     <outline text="wreckage/salvage" type="rss" xmlUrl="https://www.wrecka.ge/rss" htmlUrl="https://www.wrecka.ge"/>

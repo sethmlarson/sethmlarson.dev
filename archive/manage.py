@@ -313,43 +313,6 @@ def update_links():
     links_path.write_text("\n".join(new_lines))
 
 
-def update_reblogs_feed():
-    articles_opml_path = archive_dir / "articles.opml"
-    articles_opml = opml.OpmlDocument.loads(articles_opml_path.read_text())
-    reblogs_xml = app_template_dir / "reblogs.xml"
-    lines = [
-        f"""<?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom">
-  <title type="text">Seth Larson (Reblogs)</title>
-  <id>https://sethmlarson.dev/reblogs/feed</id>
-  <updated>{datetime.datetime.now(tz=datetime.UTC).strftime('%Y-%m-%dT%H:%M:%SZ')}</updated>
-  <link href="https://sethmlarson.dev/reblogs" />
-  <link href="https://sethmlarson.dev/reblogs/feed" rel="self" />
-  <author>
-    <name>Seth Larson</name>
-    <uri>https://sethmlarson.dev</uri>
-    <email>sethmichaellarson@gmail.com</email>
-  </author>
-  <icon>https://github.com/sethmlarson.png</icon>
-  <logo>https://github.com/sethmlarson.png</logo>"""]
-
-    for outline in articles_opml.outlines[:10]:
-        lines.append(f'<entry xml:base="https://sethmlarson.dev/reblogs/feed">')
-        title, author = re.match(
-            r"^“(.+)”(?: by (.+))?$", outline.text,
-        ).groups()
-        lines.append(dedent(f"""<title type="text">{title}</title>
-<id>{outline.url}</id>
-<published>{outline.created.strftime('%Y-%m-%dT%H:%M:%SZ')}</published>
-<link href="{outline.url}" />"""))
-        if author:
-            lines.append(f"<author><name>{author}</name></author>")
-        lines.append('</entry>')
-
-    lines.append("</feed>")
-    reblogs_xml.write_text("\n".join(lines))
-
-
 def mastodon_follow_graph():
     mastodon_followers_path = archive_dir / "mastodon-followers.opml"
     mastodon_following_path = archive_dir / "mastodon-following.opml"
@@ -395,4 +358,3 @@ if __name__ == "__main__":
             mastodon_follow_graph()
     # articles_opml_from_links()
     update_links()
-    update_reblogs_feed()

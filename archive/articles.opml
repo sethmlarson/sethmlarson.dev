@@ -8,6 +8,22 @@
     <docs>http://opml.org/spec2.opml</docs>
   </head>
   <body>
+    <outline text="“Introducing my kids to video-games” by Max Glenister" type="link" created="Wed, 11 Nov 2026 16:45:59 +0000" url="https://blog.omgmog.net/post/how-ive-been-introducing-my-kids-to-videogames" category="Life"/>
+    <outline text="“Reset: Awestuck” by Kyle Starr" type="link" created="Tue, 10 Nov 2026 19:40:36 +0000" url="https://www.youtube.com/watch?v=UfbyeTeP7Q0" category="Retro Gaming"/>
+    <outline text="“Apple personal knowledge graph”" type="link" created="Sat, 07 Nov 2026 19:17:01 +0000" url="https://8rank.ai/game/apple-intelligence-personal-knowledge-graph" category="Software and OSS"/>
+    <outline text="“Robotic claw arm made of string”" type="link" created="Tue, 03 Nov 2026 22:13:53 +0000" url="https://neufangled.com" category="Toys and Art"/>
+    <outline text="“Memory Card Manager JS” by Marco Bledo" type="link" created="Sun, 01 Nov 2026 20:48:52 +0000" url="https://www.marcrobledo.com/memory-card-manager-js" category="Retro Gaming"/>
+    <outline text="“Four Swords Adventures GBA-link patch”" type="link" created="Sat, 31 Oct 2026 17:03:15 +0000" url="https://github.com/nbouteme/fsanogba" category="Retro Gaming"/>
+    <outline text="“Halloween surprises hiding in Super Mario World” by Drew Mackie" type="link" created="Tue, 27 Oct 2026 15:49:02 +0000" url="https://www.thrillingtalesofoldvideogames.com/blog/super-mario-world-halloween-secret" category="Retro Gaming"/>
+    <outline text="“Local Wikipedia”" type="link" created="Fri, 23 Oct 2026 12:52:15 +0000" url="https://edjefferson.com/localwiki" category="Toys and Art"/>
+    <outline text="“What made you happy today?”" type="link" created="Thu, 15 Oct 2026 15:53:30 +0000" url="https://catchabird.com" category="Toys and Art"/>
+    <outline text="“Video-game homebrew made by humans”" type="link" created="Tue, 13 Oct 2026 17:31:53 +0000" url="https://aramya.neocities.org/misc/no-ai-list-consoles" category="Retro Gaming"/>
+    <outline text="“Who lost my lap infant?” by Julie Tibshirani" type="link" created="Tue, 13 Oct 2026 15:07:44 +0000" url="https://jtibs.substack.com/p/who-lost-my-lap-infant" category="Software and OSS"/>
+    <outline text="“Preserving Animal Crossing: City Folk DLC” by Aurum" type="link" created="Mon, 12 Oct 2026 19:21:59 +0000" url="https://sunakazekun.github.io/ACCF-DLC-Preservation" category="Retro Gaming"/>
+    <outline text="“No man is an island” by Fernando Borretti" type="link" created="Mon, 12 Oct 2026 16:01:55 +0000" url="https://borretti.me/article/no-man-is-an-island" category="Life"/>
+    <outline text="“Post-quantum cryptographic right answers” by Filippo Valsorda" type="link" created="Mon, 12 Oct 2026 13:28:37 +0000" url="https://words.filippo.io/right-answers" category="Security"/>
+    <outline text="“one more run” by Grayson Morley" type="link" created="Fri, 02 Oct 2026 15:39:04 +0000" url="https://onemorerun.blog" category="Retro Gaming"/>
+    <outline text="“Retro Song Bird”" type="link" created="Wed, 30 Sep 2026 13:07:27 +0000" url="https://www.retrosongbird.com" category="Retro Gaming"/>
     <outline text="“Billy Hatcher and the Giant Egg website”" type="link" created="Wed, 23 Sep 2026 14:38:00 +0000" url="https://giantegg.sega.jp" category="Retro Gaming"/>
     <outline text="“Loneliness as a defective control system” by Adam Mastroianni" type="link" created="Wed, 23 Sep 2026 14:13:25 +0000" url="https://www.experimental-history.com/p/there-is-no-epidemic-of-loneliness" category="Social Media"/>
     <outline text="“Can gzip be a language model?” by Nathan Barry" type="link" created="Tue, 22 Sep 2026 15:42:01 +0000" url="https://nathan.rs/posts/gzip-lm" category="Software and OSS"/>
@@ -514,8 +530,8 @@
     <outline text="“Super Mario 64 in Sonic Adventure DX” by Sora" type="link" created="Mon, 11 Nov 2024 21:29:30 +0000" url="https://gamebanana.com/mods/544238" category="Retro Gaming"/>
     <outline text="“FlippyDrive for the GameCube” by Macho Nacho" type="link" created="Mon, 11 Nov 2024 21:29:29 +0000" url="https://www.youtube.com/watch?v=1-LWI2tGfhQ" category="Retro Gaming"/>
     <outline text="“Super Nintendo Video System” by Fabien Sanglard" type="link" created="Mon, 11 Nov 2024 21:29:28 +0000" url="https://fabiensanglard.net/snes_video/index.html" category="Retro Gaming"/>
-    <outline text="“Super Paper Mario's design” by Kirbyster" type="link" created="Mon, 11 Nov 2024 21:29:26 +0000" url="https://youtube.com/watch?si=BDytOgheHFncVBK9&amp;v=tfS9SYPT-jw" category="Retro Gaming"/>
     <outline text="“A video about Melee” by AsumSaus" type="link" created="Mon, 11 Nov 2024 21:29:26 +0000" url="https://youtu.be/nviIKTywuYU?si=mgFOhNBRMCTAIwOU" category="Retro Gaming"/>
+    <outline text="“Super Paper Mario's design” by Kirbyster" type="link" created="Mon, 11 Nov 2024 21:29:26 +0000" url="https://youtube.com/watch?si=BDytOgheHFncVBK9&amp;v=tfS9SYPT-jw" category="Retro Gaming"/>
     <outline text="“ORANGE FM, Game Boy cartridge for FM Radio” by Evan Barger" type="link" created="Mon, 11 Nov 2024 21:29:25 +0000" url="https://orangegb.com/orangefm" category="Retro Gaming"/>
     <outline text="“Gamecube ASCII keyboard controller and libogc” by Gered King" type="link" created="Mon, 11 Nov 2024 21:29:23 +0000" url="http://www.blarg.ca/2021/02/15/using-a-gamecube-ascii-keyboard-controller-with-libogc" category="Retro Gaming"/>
     <outline text="“GameCube, Wii, Wii U, and PC connected via Broadband Adapter” by Good Vibes Gaming" type="link" created="Mon, 11 Nov 2024 21:29:22 +0000" url="https://www.youtube.com/watch?v=699HVbOKNtc" category="Retro Gaming"/>
@@ -631,6 +647,9 @@
     <outline text="“E-Reader Info and Downloads” by Kiczek" type="link" created="Thu, 07 Nov 2024 18:42:12 +0000" url="http://ereader.kiczek.com" category="Retro Gaming"/>
     <outline text="“Link to web content in URL fragments”" type="link" created="Thu, 07 Nov 2024 17:29:49 +0000" url="https://alfy.blog/2024/10/19/linking-directly-to-web-page-content.html" category="Software and OSS"/>
     <outline text="“Mii Library”" type="link" created="Wed, 06 Nov 2024 20:47:32 +0000" url="https://www.miilibrary.com" category="Retro Gaming"/>
+    <outline text="“Django as a simple static site builder”" type="link" created="Mon, 26 Oct 2026 17:19:55 +0000" url="http://nanodjango.dev/blog/2026-10-static-site-builder" category="Software and OSS"/>
+    <outline text="“Indian government sites are serving revoked eMudhra certificates”" type="link" created="Sun, 25 Oct 2026 18:51:00 +0000" url="https://captnemo.in/blog/2026/10/23/emsign-revoked-gov-in" category="Security"/>
+    <outline text="“Poisoning the web with fake statistics” by Metehan Yesilyurt" type="link" created="Tue, 20 Oct 2026 14:29:20 +0000" url="https://peec.ai/blog/publish-stats-get-cited-the-tactic-that-put-my-data-all-over-the-web" category="Social Media"/>
     <outline text="“Creepy crawlies — Konstantin Ryabitsev”" type="link" created="Sun, 30 Aug 2026 21:42:22 +0000" url="https://people.kernel.org/monsieuricon/creepy-crawlies" category="Software and OSS"/>
     <outline text="“FamiCrank (Famicom/NES for Playdate)” by Giorgio Pomettini" type="link" created="Wed, 08 Jul 2026 00:41:58 +0000" url="https://pomettini.itch.io/famicrank-nes-for-playdate" category="Retro Gaming"/>
     <outline text="“Penka Jane // The Folks From Minnesota (&quot;warlike lads&quot;...revised)”" type="link" created="Fri, 30 Jan 2026 22:30:00 +0000" url="https://www.youtube.com/shorts/eXbY43ulPZM" category="Life"/>
