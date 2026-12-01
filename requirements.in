@@ -9,4 +9,4 @@ werkzeug
 whitenoise
 beautifulsoup4
 opml
-lxml==7.0.0a1
+lxml==7.0.0b1
