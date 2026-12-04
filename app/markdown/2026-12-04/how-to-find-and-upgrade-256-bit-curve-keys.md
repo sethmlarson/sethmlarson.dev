@@ -37,9 +37,8 @@ Okay, so let's upgrade the SSH key now. Unfortunately I'm not able to generate
 quantum-safe SSH keys yet (`ssh -Q key | grep -i mldsa` is empty), Ubuntu 26.04.1 ships
 10.2p1 and support is in OpenSSH 10.4.
 
-I don't think GitHub supports ML-DSA yet, but I hesitate to
-even write it down that they don't [as support will likely be prioritized](https://github.com/orgs/community/discussions/214623)? If GitHub supports
-`ssh-mldsa44-ed25519` at the time you're reading this then use `ssh-keygen -t mldsa44-ed25519 ...`, otherwise proceed with P-384.
+GitHub doesn't support ML-DSA for SSH yet ([SSH ML-DSA is still an IETF draft](https://datatracker.ietf.org/doc/draft-sfluhrer-ssh-mldsa/)).
+If GitHub supports `ssh-mldsa44-ed25519` at the time you're reading this then use `ssh-keygen -t mldsa44-ed25519 ...`, otherwise proceed with P-384 or RSA-4096.
 
 You can generate a P-384 elliptic curve SSH key like so:
 
@@ -47,16 +46,19 @@ You can generate a P-384 elliptic curve SSH key like so:
 ssh-keygen -t ecdsa -b 384 -C '(comment)' (...options for encryption like '-a 100')
 ```
 
+Note that if you're generating a new key with a hardware key (`-sk` suffix) please check that the
+generated key is *actually using P-384*, OpenSSH will ignore
+the `-b` option for hardware keys. From the OpenSSH `-b` manpage:
+
+> "ECDSA-SK, Ed25519 and Ed25519-SK keys have a fixed length and the -b flag will be ignored."
+
 After you generate the file locally, [register the SSH key with your password
 manager](https://jola.dev/posts/you-cant-afford-ssh-keys-disk)
 and remove the files from your filesystem. Funnily enough, this is how I
 discovered that [Bitwarden only supports ED25519 and RSA SSH keys](https://bitwarden.com/help/about-ssh/). It pains me to say that
-having an RSA-4096 key is *probably* a decent stop-gap at this point until you
-can upgrade to a quantum-safe algorithm.
-
-For hardware-based SSH keys my understanding is
-that support is not uniform, so consult with the documentation for the specific
-hardware key you own and generate new keys if needed.
+having an RSA-4096 key is a decent stop-gap at this point until you
+can upgrade to a quantum-safe key across both your <nobr>hardware key / password manager</nobr>
+and services you're using the key with.
 
 After you've generated and tested using your new key then don't forget to unregister
 your now unused key with services and removing the key from your SSH agent, computer, etc.
