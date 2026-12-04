@@ -7,7 +7,7 @@ the ECDSA P-256 curve would not be accepted after March 17, 2027.
 This is ~100 days (a very short timespan for anything that affects "all CAs")
 and [would affect ~25% of all web traffic](https://unmitigatedrisk.com/2026/12/why-your-ca-is-about-to-have-a-busy-december/), which is not something one would do for no reason.
 
-Speaking of long-lived keys, SSH keys are similar to root and intermediate CA
+Speaking of long-lived keys, SSH and PGP keys are similar to root and intermediate CA
 certificates in that way. I don't think this is a "drop everything and do this now"
 situation, but the timeline of "next three months" seems prudent.
 Here's how to find keys that you should upgrade
@@ -61,4 +61,4 @@ hardware key you own and generate new keys if needed.
 After you've generated and tested using your new key then don't forget to unregister
 your now unused key with services and removing the key from your SSH agent, computer, etc.
 
-Thank you to William Woodruff for this review of this document prior to publication.
+Thank you to [William Woodruff](https://yossarian.net/) for reviewing this document prior to publication.
