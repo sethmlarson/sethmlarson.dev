@@ -39,9 +39,9 @@ quantum-safe SSH keys yet (`ssh -Q key | grep -i mldsa` is empty), Ubuntu 26.04.
 
 I don't think GitHub supports ML-DSA yet, but I hesitate to
 even write it down that they don't [as support will likely be prioritized](https://github.com/orgs/community/discussions/214623)? If GitHub supports
-`ssh-mldsa44-ed25519` at the time you're reading this then use `ssh-keygen -t mldsa44-ed25519 ...`, otherwise proceed with P-348.
+`ssh-mldsa44-ed25519` at the time you're reading this then use `ssh-keygen -t mldsa44-ed25519 ...`, otherwise proceed with P-384.
 
-You can generate a P-348 elliptic curve SSH key like so:
+You can generate a P-384 elliptic curve SSH key like so:
 
 ```
 ssh-keygen -t ecdsa -b 384 -C '(comment)' (...options for encryption like '-a 100')
