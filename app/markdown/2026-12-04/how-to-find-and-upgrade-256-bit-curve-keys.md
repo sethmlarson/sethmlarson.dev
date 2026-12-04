@@ -26,13 +26,18 @@ your SSH agent. The same is true for PGP keys, if you have those on your system:
 gpg -k --keyid-format long | grep -E '^(pub|sub|sec|ssb)[#>]? +[^/ ]*(25519|256)' | grep -viE 'ky[0-9]|dil[0-9]|ml-?kem|ml-?dsa'
 ```
 
-Here's what running these commands returns on my computer as of this morning:
+
+Here's what running these two commands returns on my computer as of this morning:
 
 ```shell
+$ ssh-add -L | grep -E '^[^ ]*(nistp256|25519)' | grep -vE '^[^ ]*ml-?dsa'
 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINzmaKr8fHsDNPeht128GMbA+fe53pjYbPgS0V8dhjfK SSH
+
+$ gpg -k --keyid-format long | grep -E '^(pub|sub|sec|ssb)[#>]? +[^/ ]*(25519|256)' | grep -viE 'ky[0-9]|dil[0-9]|ml-?kem|ml-?dsa'
 ```
 
-Seems that my PGP key is using RSA-4096 which is not a concern for *today*.
+Okay, so my SSH key is using ED25519 meaning a 256-bit elliptic curve. Running `gpg` didn't detect any hits and digging
+in deeper it seems my PGP key is using RSA-4096 which is not a concern for *today*.
 Okay, so let's upgrade the SSH key now. Unfortunately I'm not able to generate
 quantum-safe SSH keys yet (`ssh -Q key | grep -i mldsa` is empty), Ubuntu 26.04.1 ships
 10.2p1, but support for `mldsa44-ed25519` in OpenSSH 10.6p2.
