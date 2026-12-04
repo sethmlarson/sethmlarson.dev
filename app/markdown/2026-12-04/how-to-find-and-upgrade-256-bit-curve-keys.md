@@ -35,10 +35,10 @@ ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINzmaKr8fHsDNPeht128GMbA+fe53pjYbPgS0V8dhjfK
 Seems that my PGP key is using RSA-4096 which is not a concern for *today*.
 Okay, so let's upgrade the SSH key now. Unfortunately I'm not able to generate
 quantum-safe SSH keys yet (`ssh -Q key | grep -i mldsa` is empty), Ubuntu 26.04.1 ships
-10.2p1 and support is in OpenSSH 10.4.
+10.2p1, but support for `mldsa44-ed25519` in OpenSSH 10.6p2.
 
 GitHub doesn't support ML-DSA for SSH yet ([SSH ML-DSA is still an IETF draft](https://datatracker.ietf.org/doc/draft-sfluhrer-ssh-mldsa/)).
-If GitHub supports `ssh-mldsa44-ed25519` at the time you're reading this then use `ssh-keygen -t mldsa44-ed25519 ...`, otherwise proceed with P-384 or RSA-4096.
+If [GitHub supports `mldsa44-ed25519` SSH keys](https://github.com/orgs/community/discussions/214623) at the time you're reading this then use `ssh-keygen -t mldsa44-ed25519 ...`, otherwise proceed with P-384 or RSA-4096.
 
 You can generate a P-384 elliptic curve SSH key like so:
 
