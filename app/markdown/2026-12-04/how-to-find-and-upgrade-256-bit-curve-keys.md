@@ -1,5 +1,42 @@
 # How to find and upgrade SSH and PGP keys using P-256, ED25519, and Curve25519
 
+Note that there are **two** current concerns with cryptography
+that are relevant right now (Dec 4th, 2026):
+
+* Post-Quantum Cryptography (PQC)
+* 256-bit Elliptic Curves (EC) such as P-256, ED25519, and Curve25519
+
+This blog post focuses on the second topic. However, while you're already making changes
+to your SSH configuration you can enable post-quantum *key exchange* 
+by adding this line to your `ssh_config` for OpenSSH 9.9+:
+
+```
+Host *
+    ...
+    KeyExchange mlkem768x25519-sha256
+```
+
+GitHub already supports this algorithm for *key exchange*.
+You can test that it's working like so:
+
+```terminaloutput
+ssh -v git@github.com 2> >(grep 'kex: algorithm')
+debug1: kex: algorithm: mlkem768x25519-sha256
+```
+
+If you see anything except `mlkem768x25519-sha256`
+after `kex: algorithm` then your SSH configuration
+change hasn't taken effect, maybe your config is elsewhere?
+
+Covered more below, post-quantum algorithms for
+*authentication* (and even P-384, frustratingly) are not
+well-supported today by SSH clients, servers, hardware keys, and password
+managers meaning most of us can't start using a quantum-safe
+algorithm yet. I am hopeful that will change rapidly with the
+news of 256-bit elliptic curve security.
+
+<!-- more -->
+
 Probably the strongest evidence that there exists an expensive break
 of 256-bit elliptic curves arrived yesterday, [Google announced that
 root and intermediate CA certificates](https://blog.google/security/keeping-https-connections-safe-in-chrome/) (read: "long-lived") that used
