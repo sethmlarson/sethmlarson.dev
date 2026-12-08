@@ -13,7 +13,7 @@ by adding this line to your `ssh_config` for OpenSSH 9.9+:
 ```
 Host *
     ...
-    KeyExchange mlkem768x25519-sha256
+    KexAlgorithms mlkem768x25519-sha256
 ```
 
 GitHub already supports this algorithm for *key exchange*.
